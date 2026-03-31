@@ -1,0 +1,77 @@
+{
+  "scan_start": "2026-02-05T00:42:35.381752",
+  "scan_end": "2026-02-05T01:28:24.995982",
+  "duration_hours": 0.7637817338888889,
+  "track_a": {
+    "session_duration_hours": 0.76,
+    "markets_scanned": 25494,
+    "negrisk_events_scanned": 0,
+    "total_opportunities": 0,
+    "single_condition": {
+      "total": 0,
+      "actionable": 0,
+      "max_spread": "0.00%"
+    },
+    "negrisk": {
+      "total": 0,
+      "actionable": 0,
+      "max_spread": "0.00%"
+    },
+    "spread_distribution": {
+      "under_1pct": 0,
+      "1_to_2pct": 0,
+      "2_to_3pct": 0,
+      "over_3pct": 0
+    },
+    "opportunities_per_hour": 0.0,
+    "actionable_per_hour": 0.0,
+    "opportunities": []
+  },
+  "track_b": {
+    "hypotheses": [
+      {
+        "name": "new_market_mispricing",
+        "description": "New markets are mispriced for 24-48 hours",
+        "conclusion": "inconclusive",
+        "confidence": 0.0,
+        "data_points": 0,
+        "recommended_action": null
+      },
+      {
+        "name": "time_of_day_opportunity",
+        "description": "Off-peak hours have more opportunities",
+        "conclusion": "supported",
+        "confidence": 1.0,
+        "data_points": 25494,
+        "recommended_action": "Focus trading on off-peak hours (UTC 8pm-8am)"
+      },
+      {
+        "name": "volume_tier_persistence",
+        "description": "Low-volume markets have persistent spreads",
+        "conclusion": "inconclusive",
+        "confidence": 0.0,
+        "data_points": 0,
+        "recommended_action": null
+      },
+      {
+        "name": "bot_rebalancing_waves",
+        "description": "Bot rebalancing creates predictable overshoots",
+        "conclusion": "inconclusive",
+        "confidence": 0.0,
+        "data_points": 0,
+        "recommended_action": null
+      }
+    ],
+    "summary": {
+      "supported": 1,
+      "rejected": 0,
+      "inconclusive": 3
+    },
+    "meta_data": {
+      "markets_tracked": 25494,
+      "new_markets_found": 0,
+      "price_movements_detected": 0,
+      "bot_patterns_detected": 0
+    }
+  }
+}
